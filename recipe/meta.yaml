@@ -3,7 +3,7 @@
 
 package:
   name: r-h5lite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b3663e8e3d7d25ef516715f5f8d6f1b413620495885ca240ab4a76820af41bda
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
